@@ -1,8 +1,9 @@
 function App() {
   return (
-    <div>
-      <h1>Fio's Portfolio</h1>
-      <p>Welcome to my website.</p>
+    <div className="min-h-screen flex items-center justify-center bg-gray-100">
+      <h1 className="font-comico text-5xl text-blue-600">
+  Hello Fio!
+</h1>
     </div>
   );
 }

@@ -1,3 +1,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@import url('https://api.fontshare.com/v2/css?f[]=comico@400&display=swap');
+h1 {
+  font-family: 'Comico', cursive;
+}
