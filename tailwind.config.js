@@ -8,6 +8,7 @@ module.exports = {
     extend: {
       fontFamily: {
         comico: ["'Comico', cursive"],
+          zodiak: ["'Zodiak', serif"],
     },
   },
 },
